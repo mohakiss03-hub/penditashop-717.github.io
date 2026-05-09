@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chez DitaBamba - Accueil</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Style additionnel pour centrer l'image des accessoires */
+        .accessoire-section .photo-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        
+        .accessoire-section .photo-card img {
+            margin: 0 auto;
+        }
+        
+        /* Optionnel : centrer toute la section */
+        .accessoire-section {
+            display: flex;
+            justify-content: center;
+        }
+        
+        .accessoire-section .photo-card {
+            max-width: 600px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="logo">
+                <h1>🍽️ Chez DitaBamba</h1>
+                <p>Snacks,Jus frais et accessoires </p>
+            </div>
+            <div class="panier-icone">
+                <a href="panier.html" class="btn-panier">
+                    🛒 Mon panier (<span id="panier-count">0</span>)
+                </a>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html">🏠 Accueil</a>
+            <a href="produits.html">🍕 Produits</a>
+            <a href="accessoires.html">👠 Accessoires</a>
+            <a href="contact.html">📞 Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero section -->
+        <section class="hero">
+            <div class="hero-overlay">
+                <h2 class="welcome-title">✨ Welcome to the DitaBamba shop ✨</h2>
+                <p>Découvrez nos délicieux snacks et nos jus frais faits maison et quelques accessoires </p>
+                <a href="produits.html" class="btn-hero">👀 Voir nos produits</a>
+            </div>
+        </section>
+        
+        <!-- Section Snacks & Jus (photos existantes) -->
+        <section class="photos">
+            <div class="photo-card animate">
+                <img src="images/saveurs.jpeg" alt="Snacks DitaBamba">
+                <div class="photo-info">
+                    <h3>🍟 Snacks maison</h3>
+                    <p>MiniPizzas, Beignets, Tacos, Fataya...</p>
+                </div>
+            </div>
+            <section class="gofio-section">
+                <div class="photo-card animate">
+                    <img src="images/gofio22.jpeg" alt="Gofio & Céréales Dita Bamba">
+                    <div class="photo-info">
+                        <h3>🌾 Éveiller vos papilles</h3>
+                        <p>Découvrez notre sélection Gofio et Céréales maison</p>
+                        <a href="produits.html" class="btn-hero" style="display: inline-block; margin-top: 0.5rem; padding: 0.5rem 1.5rem;">Voir les produits →</a>
+                    </div>
+                </div>
+            </section>
+            <div class="photo-card animate">
+                <img src="images/jus2.jpeg" alt="Jus Dita Bamba">
+                <div class="photo-info">
+                    <h3>🍹 Jus frais</h3>
+                    <p>Bouye, Bissap, Gingembre, Tamarin...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Accessoires Promo -->
+        <section class="accessoires-promo">
+            <div class="accessoires-content">
+                <h2>👠 Découvrez aussi nos Accessoires</h2>
+                <p>Chaussures élégantes, bijoux raffinés, et bien plus pour compléter votre style.</p>
+                <p class="accessoires-sous-titre">✨ Faites-vous plaisir avec notre nouvelle collection ✨</p>
+                <a href="accessoires.html" class="btn-accessoires">🛍️ Explorer la collection</a>
+            </div>
+        </section>
+        
+        <!-- Section Accessoire avec image centrée -->
+        <section class="accessoire-section">
+            <div class="photo-card animate">
+                <img src="images/new222.jpeg" alt="accessoires Dita Bamba">
+                <div class="photo-info">
+                    <h3>✨ Nouveauté ✨</h3>
+                    <p>Chaussures élégantes, bijoux raffinés, et bien plus pour compléter votre style.</p>
+                    <a href="accessoires.html" class="btn-hero" style="display: inline-block; margin-top: 0.5rem; padding: 0.5rem 1.5rem;">Voir les produits →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Réseaux sociaux -->
+        <section class="reseaux-sociaux">
+            <h3>Suivez-nous et commandez</h3>
+            <div class="social-links">
+                <a href="https://www.tiktok.com/@ditabmba7" target="_blank" rel="noopener noreferrer">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3046/3046126.png" alt="TikTok" class="social-icon">
+                    TikTok
+                </a>
+                <a href="https://wa.me/221777171594" target="_blank" rel="noopener noreferrer">
+                    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" class="social-icon">
+                    WhatsApp
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chez DitaBamba - Ndayane après le port - 📞 +221777171594</p>
+    </footer>
+
+    <script src="panier.js"></script>
+</body>
+</html>

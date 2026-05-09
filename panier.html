@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon panier - Chez DitaBamba</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div>
+                <h1>Chez DitaBamba</h1>
+                <p>DitaBamba shop Ndayane</p>
+            </div>
+            <div class="panier-icone">
+                <a href="panier.html" class="btn-panier">
+                    🛒 Mon panier (<span id="panier-count">0</span>)
+                </a>
+            </div>
+        </div>
+        <nav>
+    <a href="index.html">🏠 Accueil</a>
+    <a href="produits.html">🍕 Produits</a>
+    <a href="accessoires.html">👠 Accessoires</a>
+    <a href="contact.html">📞 Contact</a>
+</nav>
+    </header>
+
+    <main>
+        <h2>Mon panier 🛒</h2>
+        <div id="panier-contenu">
+            <p>Votre panier est vide.</p>
+        </div>
+        <div id="panier-actions" style="display: none;">
+            <button id="vider-panier" class="btn-supprimer">Vider le panier</button>
+            <button id="commander" class="btn-commander">Passer commande</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chez DitaBamba - Ndayane après le port</p>
+    </footer>
+
+    <script src="panier.js"></script>
+</body>
+</html>
